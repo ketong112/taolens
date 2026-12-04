@@ -10,7 +10,7 @@ Subnets**. Solo entry.
 
 ## Live demo
 
-Preview deployment URL — see `BUILD-SUMMARY.md` (added after the first deploy).
+https://taolens.vercel.app
 
 ## What it shows
 
